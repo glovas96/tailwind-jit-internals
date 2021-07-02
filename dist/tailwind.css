@@ -1,0 +1,16 @@
+/* Сгенерировано tailwind 2.2 JIT; npm run build:css для пересборки */
+*,::before,::after{box-sizing:border-box;border-width:0;border-style:solid}
+body{margin:0;font-family:system-ui,sans-serif;line-height:1.5;background:#f8f9fa}
+.mx-auto{margin-left:auto;margin-right:auto}
+.max-w-3xl{max-width:48rem}
+.p-4{padding:1rem}
+.bg-white{--tw-bg-opacity:1;background-color:rgba(255,255,255,var(--tw-bg-opacity))}
+.border{border-width:1px;border-color:#d0d7de}
+.rounded{border-radius:.25rem}
+.text-blue-700{color:#1d4ed8}
+.mt-2{margin-top:.5rem}
+.p-\[18px\]{padding:18px}
+.text-balance{text-wrap:balance}
+.grid{display:grid}
+.gap-3{gap:.75rem}
+.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}
