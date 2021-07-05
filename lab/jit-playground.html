@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Tailwind JIT</title>
+<link rel="stylesheet" href="../dist/tailwind.css"/>
+</head>
+<body>
+<main class="max-w-3xl mx-auto p-4">
+<h1 class="mt-2">tailwind-jit-internals</h1>
+<p class="text-blue-700 text-balance">Arbitrary: <code>p-[18px]</code> на блоке ниже; plugin <code>text-balance</code>.</p>
+<div class="bg-white border rounded p-[18px] grid gap-3 grid-cols-2">
+<div class="border rounded p-4">JIT purge смотрит только lab/**/*.html</div>
+<div class="border rounded p-4">tailwind.config.js в корне</div>
+</div>
+</main>
+</body>
+</html>
